@@ -1,2 +1,2 @@
 Screenshots :
-![lol](https://ibb.co/Z2BTtS9)
+![1](https://ibb.co/Z2BTtS9)
